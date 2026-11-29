@@ -67,3 +67,13 @@ Data: 2026-11-28 | Status: Aceita
 Contexto: o produto é inicialmente um laboratório de aprendizagem, sem usuários externos ou necessidade de infraestrutura comercial.
 Decisão: orçamento inicial de R$ 0; priorizar execução local e cotas gratuitas antes e após a implantação, enquanto forem suficientes. Gastos pontuais exigem avaliação de necessidade. A assinatura do ChatGPT é separada dos custos operacionais do produto.
 Consequências: manter custo zero enquanto execução local e cotas gratuitas forem suficientes. Quando houver necessidade justificada, avaliar um orçamento limitado. Monitorar custos, limites e eficiência; confirmar disponibilidade de planos gratuitos antes de adotá-los.
+
+
+## Refinamento da trilha — 29/11/2026
+
+- Evals desde os primeiros experimentos com LLMs: exemplos de referência, critérios explícitos, regressões e análise de falhas.
+- LLMOps como disciplina transversal: versionamento de prompts e modelos, tracing, tokens, custo, latência e qualidade.
+- Segurança desde o design: prompt injection, isolamento de contexto, permissões mínimas de ferramentas e proteção de dados.
+- Inferência e serving: fundamentos de GPU, quantização, modelos locais e comparação exploratória de KServe, Triton e Ray Serve, sem tornar essas ferramentas pré-requisitos do MVP.
+
+Manter os seis pilares e a distribuição de formação; incorporar as práticas conforme os experimentos exigirem.
