@@ -9,5 +9,8 @@ Mentoria aos sábados: retrospectiva, perguntas técnicas uma por vez inicialmen
 
 Mensalmente: revisar matriz com evidências, ajustar prioridades e elaborar o próximo plano. Publicar artigos quando houver aprendizados substanciais.
 
+## Práticas transversais
+Nos experimentos com LLMs, introduzir critérios de avaliação antes da execução e registrar versões, resultados e métricas disponíveis. Discutir riscos de segurança desde o design e incorporar práticas de LLMOps conforme a complexidade. Usar a [matriz](competency-matrix.md) e o [roadmap](../planning/roadmap.md) para calibrar profundidade; não criar exercícios artificiais, novas trilhas ou infraestrutura sem necessidade. Se houver conflito de tempo, repriorizar em vez de ampliar a carga.
+
 ## Continuidade
 Registrar data, tópico, atividades, evidências, dificuldades, decisões, próximo passo e pendências no diário. Atualizar níveis somente com evidência; preservar registros anteriores. Referência de 10 horas semanais, fundamentos antes de frameworks, execução local e recursos gratuitos prioritários.

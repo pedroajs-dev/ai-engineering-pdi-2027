@@ -76,4 +76,4 @@ Consequências: manter custo zero enquanto execução local e cotas gratuitas fo
 - Segurança desde o design: prompt injection, isolamento de contexto, permissões mínimas de ferramentas e proteção de dados.
 - Inferência e serving: fundamentos de GPU, quantização, modelos locais e comparação exploratória de KServe, Triton e Ray Serve, sem tornar essas ferramentas pré-requisitos do MVP.
 
-Manter os seis pilares e a distribuição de formação; incorporar as práticas conforme os experimentos exigirem.
+Manter os seis pilares, a distribuição 75/15/10 e a referência de 10 horas semanais; incorporar as práticas conforme os experimentos exigirem. Evals, LLMOps e segurança são critérios incrementais de qualidade, não trilhas paralelas. Priorizar autonomia em avaliação, operação e segurança de aplicações; compreensão de inferência e familiaridade com frameworks de serving. Repriorizar atividades menos relevantes se houver conflito de tempo; preservar System Design generalista, fundamentos antes de frameworks e execução local/recursos gratuitos. A matriz detalha evidências e o roadmap orienta a progressão; nenhum nível é presumido.
