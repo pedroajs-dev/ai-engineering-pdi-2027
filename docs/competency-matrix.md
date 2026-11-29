@@ -21,6 +21,21 @@ Evidências: suite de avaliações versionada, relatório de regressões, testes
 ## P6 — AI System Design & Infrastructure
 Baseline: experiência transferível em sistemas distribuídos, Kafka, observabilidade e containers; cloud, Kubernetes e serving de ML a avaliar. Meta: L3 em arquitetura de aplicações, caching, model routing, deploy, operação e trade-offs; L2 em Azure, Kubernetes, IaC e fundamentos de GPU/serving; KServe, Triton, Ray Serve e otimização avançada exploratórios.
 Evidências: ADRs, aplicação com acesso controlado, CI/CD, observabilidade, testes de carga e resiliência, orçamento e discussão de alternativas. System Design complementar: pagamentos, consistência, particionamento, mensageria e processamento de eventos.
+## Profundidade e critérios transversais
+Os níveis abaixo refinam as metas existentes, sem novos pilares. L3 é autonomia demonstrável no laboratório; L4 continua fora da exigência geral. L2 é compreensão aplicada com apoio; L1 é familiaridade.
+
+| Competência | Meta | Evidência mínima |
+|---|---|---|
+| Evals (P3/P5) | L3 | Dataset pequeno e versionado com casos normais, limites e adversariais; testes determinísticos e avaliações probabilísticas com repetições quando viáveis; comparar duas configurações sobre os mesmos casos, reportar regressões, custo e limitações. |
+| LLM-as-a-Judge (P5) | L2 | Comparar julgamento automático com amostra revisada por humano; explicar vieses de posição, verbosidade e dependência do modelo, sem tratar o juiz como verdade absoluta. |
+| LLMOps (P2/P5/P6) | L3 | Versionar prompt, modelo e parâmetros; correlacionar traces, tokens, latência, erros e qualidade; demonstrar routing/fallback com limites; integrar uma avaliação de regressão ao CI e definir sinal de monitoramento pós-deploy. |
+| Segurança (P4/P5/P6) | L3 | Threat model enxuto; testes de injection direta e indireta, isolamento de contexto/memória e permissões de ferramentas; demonstrar proteção de dados e menor privilégio, com limites dos guardrails explicitados. |
+| Red teaming (P5) | L2 | Exercitar cenários adversariais controlados e registrar falhas residuais; não confundir ausência de falhas na amostra com segurança comprovada. |
+| Inferência e serving (P2/P6) | L2 | Explicar GPU, quantização, batching e KV cache; executar um modelo pequeno localmente se houver recursos e comparar latência, throughput e memória, indicando hardware e limitações. Sem GPU disponível, usar medições em CPU e explicar as diferenças esperadas, sem inventar benchmarks. |
+| KServe, Triton, Ray Serve (P6) | L1 | Explicar finalidade, diferenças e condições de adoção; nenhuma implantação dos três é obrigatória. |
+
+Reutilizar os experimentos e o projeto principal para produzir evidências. Para RAG, separar recuperação (por exemplo Recall@k) de qualidade/fidelidade da resposta; para agentes, avaliar também trajetória, contratos e efeitos das ferramentas. Definir critérios antes da comparação, preservar casos de regressão e reservar casos não usados no ajuste quando viável. Não exigir plataforma de evals, observabilidade distribuída ou serving dedicado antes que a complexidade justifique.
+
 ## Histórico mensal
 Novembro de 2026: baseline qualitativo, ainda sem avaliação formal. Dezembro de 2026 a junho de 2027: preencher ao final de cada mês com competência, nível observado, evidência verificável, lacuna e próximo passo. Registrar NE quando não houver evidência. Não elevar nível apenas por conclusão de curso.
 ## Prontidão em junho/julho

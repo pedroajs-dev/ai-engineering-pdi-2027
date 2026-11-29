@@ -5,6 +5,7 @@ Jornada pública de formação em AI Engineering, de dezembro de 2026 a junho de
 - [Matriz de competências](docs/competency-matrix.md)
 - [Decisões de formação](docs/decision-log.md)
 - [Guia de continuidade](docs/continuity-guide.md)
+- [Roadmap](planning/roadmap.md)
 - [Plano de dezembro](planning/2026-12.md)
 - [Diário](journal/2026-11.md)
 
